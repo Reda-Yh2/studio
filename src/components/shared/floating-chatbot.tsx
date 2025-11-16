@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useRef, useEffect, useCallback } from "react";
+import { useState, useRef, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle, CardFooter } from "@/components/ui/card";
@@ -23,12 +23,6 @@ const FloatingChatbot = () => {
   const { t } = useTranslation();
   const scrollAreaRef = useRef<HTMLDivElement>(null);
 
-  const scrollToBottom = useCallback(() => {
-    if (scrollAreaRef.current) {
-      scrollAreaRef.current.scrollTop = scrollAreaRef.current.scrollHeight;
-    }
-  }, []);
-
   useEffect(() => {
     if (isOpen) {
       setMessages([{ sender: 'bot', text: t('chatbot.greeting') }]);
@@ -36,10 +30,10 @@ const FloatingChatbot = () => {
   }, [isOpen, t]);
 
   useEffect(() => {
-    if (messages.length) {
-      setTimeout(scrollToBottom, 100);
+    if (scrollAreaRef.current) {
+      scrollAreaRef.current.scrollTop = scrollAreaRef.current.scrollHeight;
     }
-  }, [messages, scrollToBottom]);
+  }, [messages]);
 
 
   const handleSendMessage = async () => {
@@ -196,5 +190,3 @@ const FloatingChatbot = () => {
 };
 
 export default FloatingChatbot;
-
-    
