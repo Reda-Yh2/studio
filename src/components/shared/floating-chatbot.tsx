@@ -21,7 +21,7 @@ const FloatingChatbot = () => {
   const [inputValue, setInputValue] = useState("");
   const [isSending, setIsSending] = useState(false);
   const { t } = useTranslation();
-  const scrollAreaRef = useRef<HTMLDivElement>(null);
+  const viewportRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     if (isOpen) {
@@ -30,12 +30,11 @@ const FloatingChatbot = () => {
   }, [isOpen, t]);
   
   useEffect(() => {
-    if (scrollAreaRef.current) {
+    if (viewportRef.current) {
         // Using `setTimeout` to make sure the scrolling happens after the new message is rendered.
         setTimeout(() => {
-            const scrollableView = scrollAreaRef.current?.querySelector('div[data-radix-scroll-area-viewport]');
-            if (scrollableView) {
-                scrollableView.scrollTop = scrollableView.scrollHeight;
+            if (viewportRef.current) {
+                viewportRef.current.scrollTop = viewportRef.current.scrollHeight;
             }
         }, 100);
     }
@@ -132,7 +131,7 @@ const FloatingChatbot = () => {
                 <CardTitle className="font-headline text-lg">{t('chatbot.title')}</CardTitle>
               </CardHeader>
               <CardContent className="flex-grow overflow-y-auto p-4">
-                <ScrollArea className="h-full" ref={scrollAreaRef}>
+                <ScrollArea className="h-full" viewportRef={viewportRef}>
                   <div className="flex flex-col space-y-4 pr-4">
                     {messages.map((message, index) => (
                       <motion.div
