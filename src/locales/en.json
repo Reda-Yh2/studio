@@ -1,0 +1,73 @@
+{
+    "hero": {
+        "name": "John Doe",
+        "tagline": "Building scalable and creative digital solutions.",
+        "download_cv": "Download CV",
+        "contact_me": "Contact Me"
+    },
+    "nav": {
+        "skills": "Skills",
+        "diplomas": "Diplomas",
+        "projects": "Projects",
+        "contact": "Contact"
+    },
+    "skills": {
+        "title": "Skills & Tech Stack"
+    },
+    "diplomas": {
+        "title": "Diplomas & Certifications",
+        "view_button": "View Diploma"
+    },
+    "projects": {
+        "title": "Projects",
+        "show_button": "Show",
+        "demo_button": "Demo"
+    },
+    "contact": {
+        "title": "Contact Me",
+        "form_title": "Send a Message",
+        "connect_title": "Connect With Me",
+        "connect_text": "Feel free to reach out on my social platforms or send me a direct message using the form.",
+        "form": {
+            "name": "Full Name",
+            "name_placeholder": "Your full name",
+            "email": "Email Address",
+            "email_placeholder": "your.email@example.com",
+            "message": "Message",
+            "message_placeholder": "Your message here...",
+            "submit": "Send Message",
+            "submitting": "Sending...",
+            "success": {
+                "title": "Message Sent!",
+                "description": "Thank you for reaching out. I'll get back to you soon."
+            },
+            "error": {
+                "title": "Uh oh! Something went wrong.",
+                "description": "There was a problem with your request. Please try again."
+            },
+            "errors": {
+              "name_min": "Name must be at least 2 characters.",
+              "email_invalid": "Invalid email address.",
+              "message_min": "Message must be at least 10 characters."
+            }
+        }
+    },
+    "footer": {
+        "rights_reserved": "All rights reserved.",
+        "built_with": "Built with Next.js, Tailwind CSS, and a touch of magic."
+    },
+    "chatbot": {
+        "title": "Dev Assistant",
+        "greeting": "Hi! How can I help you today?",
+        "input_placeholder": "Type your message...",
+        "toggle_button_label": "Toggle Chatbot"
+    },
+    "scrollToTop": {
+        "label": "Scroll to top"
+    },
+    "theme": {
+        "light": "Light",
+        "dark": "Dark",
+        "system": "System"
+    }
+}

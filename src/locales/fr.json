@@ -1,0 +1,73 @@
+{
+    "hero": {
+        "name": "Jean Dupont",
+        "tagline": "Construire des solutions numériques évolutives et créatives.",
+        "download_cv": "Télécharger CV",
+        "contact_me": "Contactez-moi"
+    },
+    "nav": {
+        "skills": "Compétences",
+        "diplomas": "Diplômes",
+        "projects": "Projets",
+        "contact": "Contact"
+    },
+    "skills": {
+        "title": "Compétences & Technologies"
+    },
+    "diplomas": {
+        "title": "Diplômes & Certifications",
+        "view_button": "Voir le diplôme"
+    },
+    "projects": {
+        "title": "Projets",
+        "show_button": "Voir",
+        "demo_button": "Démo"
+    },
+    "contact": {
+        "title": "Contactez-moi",
+        "form_title": "Envoyer un message",
+        "connect_title": "Restons connectés",
+        "connect_text": "N'hésitez pas à me contacter sur mes réseaux sociaux ou à m'envoyer un message direct via le formulaire.",
+        "form": {
+            "name": "Nom complet",
+            "name_placeholder": "Votre nom complet",
+            "email": "Adresse e-mail",
+            "email_placeholder": "votre.email@exemple.com",
+            "message": "Message",
+            "message_placeholder": "Votre message ici...",
+            "submit": "Envoyer le message",
+            "submitting": "Envoi...",
+            "success": {
+                "title": "Message envoyé !",
+                "description": "Merci de m'avoir contacté. Je vous répondrai bientôt."
+            },
+            "error": {
+                "title": "Oh oh ! Une erreur est survenue.",
+                "description": "Un problème est survenu avec votre demande. Veuillez réessayer."
+            },
+            "errors": {
+              "name_min": "Le nom doit contenir au moins 2 caractères.",
+              "email_invalid": "Adresse e-mail invalide.",
+              "message_min": "Le message doit contenir au moins 10 caractères."
+            }
+        }
+    },
+    "footer": {
+        "rights_reserved": "Tous droits réservés.",
+        "built_with": "Construit avec Next.js, Tailwind CSS, et une touche de magie."
+    },
+    "chatbot": {
+        "title": "Assistant Dev",
+        "greeting": "Bonjour ! Comment puis-je vous aider aujourd'hui ?",
+        "input_placeholder": "Tapez votre message...",
+        "toggle_button_label": "Ouvrir/Fermer le Chatbot"
+    },
+    "scrollToTop": {
+        "label": "Remonter en haut"
+    },
+    "theme": {
+        "light": "Clair",
+        "dark": "Sombre",
+        "system": "Système"
+    }
+}
